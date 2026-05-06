@@ -6,7 +6,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/aryaashish/agent-wizard/internal/manifest"
+	"github.com/anujyad31/agent-wizard/internal/manifest"
 )
 
 // Check validates optional environment policy hooks for CI.

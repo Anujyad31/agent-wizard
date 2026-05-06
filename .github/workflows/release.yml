@@ -107,7 +107,7 @@ jobs:
         env:
           VERSION: ${{ github.ref_name }}
         run: |
-          curl -fsSL https://raw.githubusercontent.com/AryaAshish/agent-wizard/${{ github.ref_name }}/install.sh | sh
+          curl -fsSL https://raw.githubusercontent.com/AnujYad31/agent-wizard/${{ github.ref_name }}/install.sh | sh
           agent-wizard --version
 
       - name: Install via npm wrapper and verify version

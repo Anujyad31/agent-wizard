@@ -10,7 +10,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/aryaashish/agent-wizard/internal/config"
+	"github.com/anujyad31/agent-wizard/internal/config"
 )
 
 func TestMaterializeSource_GitLocalRepo(t *testing.T) {

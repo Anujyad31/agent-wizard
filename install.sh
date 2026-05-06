@@ -2,7 +2,7 @@
 set -eu
 VERSION="${VERSION:-latest}"
 DIR="${INSTALL_DIR:-$HOME/go/bin}"
-REPO="${REPO:-AryaAshish/agent-wizard}"
+REPO="${REPO:-AnujYad31/agent-wizard}"
 BASE_URL="${BASE_URL:-}"
 
 resolve_version() {

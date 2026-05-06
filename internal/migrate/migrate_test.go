@@ -5,7 +5,7 @@ import (
 	"path/filepath"
 	"testing"
 
-	"github.com/aryaashish/agent-wizard/internal/manifest"
+	"github.com/anujyad31/agent-wizard/internal/manifest"
 )
 
 func TestRunCreatesBackupAndPreservesManifest(t *testing.T) {

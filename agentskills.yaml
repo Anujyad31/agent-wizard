@@ -1,0 +1,9 @@
+schemaVersion: 1
+targetDir: .agents/skills
+installMode: manifest-only
+sources:
+    - community
+    - my-local
+skills:
+    - my-local/jira-ticket-helper
+    - my-local/custom-agent

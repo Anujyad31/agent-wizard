@@ -4,12 +4,12 @@ import (
 	"fmt"
 	"sort"
 
-	"github.com/aryaashish/agent-wizard/internal/community"
-	"github.com/aryaashish/agent-wizard/internal/config"
-	"github.com/aryaashish/agent-wizard/internal/manifest"
-	"github.com/aryaashish/agent-wizard/internal/model"
-	"github.com/aryaashish/agent-wizard/internal/packs"
-	"github.com/aryaashish/agent-wizard/internal/skills"
+	"github.com/anujyad31/agent-wizard/internal/community"
+	"github.com/anujyad31/agent-wizard/internal/config"
+	"github.com/anujyad31/agent-wizard/internal/manifest"
+	"github.com/anujyad31/agent-wizard/internal/model"
+	"github.com/anujyad31/agent-wizard/internal/packs"
+	"github.com/anujyad31/agent-wizard/internal/skills"
 )
 
 // BuildBuckets aggregates discovered skills keyed by bare id across configured sources (manifest order).

@@ -12,7 +12,7 @@ trap 'rm -rf "$WORK_DIR"' EXIT
 
 VERSION="${VERSION#v}"
 FORMULA_NAME="agent-wizard.rb"
-URL_BASE="https://github.com/AryaAshish/agent-wizard/releases/download/v${VERSION}"
+URL_BASE="https://github.com/AnujYad31/agent-wizard/releases/download/v${VERSION}"
 ARCHIVE="agent-wizard_${VERSION}_darwin_arm64.tar.gz"
 CHECKSUMS_URL="${URL_BASE}/checksums.txt"
 
@@ -28,7 +28,7 @@ mkdir -p "$WORK_DIR/tap/Formula"
 cat > "$WORK_DIR/tap/Formula/${FORMULA_NAME}" <<EOF
 class AgentWizard < Formula
   desc "Local-first CLI for reusable agent skills"
-  homepage "https://github.com/AryaAshish/agent-wizard"
+  homepage "https://github.com/AnujYad31/agent-wizard"
   url "${URL_BASE}/${ARCHIVE}"
   sha256 "${SHA}"
   version "${VERSION}"

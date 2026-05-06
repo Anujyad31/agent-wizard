@@ -8,7 +8,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/aryaashish/agent-wizard/internal/config"
+	"github.com/anujyad31/agent-wizard/internal/config"
 )
 
 func TestEndUserFlow_LocalSource_Pack_Lock_Sync_StatusJSON(t *testing.T) {

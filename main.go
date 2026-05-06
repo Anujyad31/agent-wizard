@@ -4,8 +4,8 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/aryaashish/agent-wizard/internal/buildinfo"
-	"github.com/aryaashish/agent-wizard/internal/cli"
+	"github.com/anujyad31/agent-wizard/internal/buildinfo"
+	"github.com/anujyad31/agent-wizard/internal/cli"
 )
 
 func main() {

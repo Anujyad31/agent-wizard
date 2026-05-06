@@ -37,7 +37,7 @@ agent-wizard sync
 ### Homebrew (recommended on macOS/Linux)
 
 ```bash
-brew tap aryaashish/tap
+brew tap anujyad31/tap
 brew install agent-wizard
 ```
 
@@ -55,19 +55,19 @@ agent-wizard --version
 ### curl installer
 
 ```bash
-curl -fsSL https://raw.githubusercontent.com/AryaAshish/agent-wizard/main/install.sh | sh
+curl -fsSL https://raw.githubusercontent.com/AnujYad31/agent-wizard/main/install.sh | sh
 ```
 
 ### Build from source (advanced, requires Go 1.22+)
 
 ```bash
-go install github.com/aryaashish/agent-wizard@main
+go install github.com/anujyad31/agent-wizard@main
 ```
 
 **Windows** (from source):
 
 ```powershell
-git clone https://github.com/AryaAshish/agent-wizard.git
+git clone https://github.com/AnujYad31/agent-wizard.git
 cd agent-wizard
 go build -o agent-wizard.exe .
 ```

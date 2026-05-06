@@ -7,7 +7,7 @@ import (
 	"strings"
 	"testing"
 
-	"github.com/aryaashish/agent-wizard/internal/config"
+	"github.com/anujyad31/agent-wizard/internal/config"
 )
 
 func TestRunHelp(t *testing.T) {
@@ -102,7 +102,7 @@ func TestRunSourcesAddGitURLFlag(t *testing.T) {
 		"sources", "add",
 		"--name", "community",
 		"--kind", "git",
-		"--git-url", "https://github.com/AryaAshish/agent-skills-community.git",
+		"--git-url", "https://github.com/AnujYad31/agent-skills-community.git",
 	}, &out)
 	if err != nil {
 		t.Fatalf("run(sources add git) error = %v", err)
@@ -120,8 +120,8 @@ func TestRunSourcesAddGitURLFlag(t *testing.T) {
 	if !ok {
 		t.Fatalf("expected source community to exist")
 	}
-	if src.GitURL != "https://github.com/AryaAshish/agent-skills-community.git" {
-		t.Fatalf("git URL = %q, want %q", src.GitURL, "https://github.com/AryaAshish/agent-skills-community.git")
+	if src.GitURL != "https://github.com/AnujYad31/agent-skills-community.git" {
+		t.Fatalf("git URL = %q, want %q", src.GitURL, "https://github.com/AnujYad31/agent-skills-community.git")
 	}
 }
 

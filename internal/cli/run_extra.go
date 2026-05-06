@@ -11,16 +11,16 @@ import (
 	"strings"
 	"time"
 
-	"github.com/aryaashish/agent-wizard/internal/cache"
-	catalog "github.com/aryaashish/agent-wizard/internal/catalog"
-	check "github.com/aryaashish/agent-wizard/internal/ci"
-	"github.com/aryaashish/agent-wizard/internal/community"
-	"github.com/aryaashish/agent-wizard/internal/config"
-	"github.com/aryaashish/agent-wizard/internal/drift"
-	"github.com/aryaashish/agent-wizard/internal/engine"
-	"github.com/aryaashish/agent-wizard/internal/manifest"
-	"github.com/aryaashish/agent-wizard/internal/migrate"
-	"github.com/aryaashish/agent-wizard/internal/skills"
+	"github.com/anujyad31/agent-wizard/internal/cache"
+	catalog "github.com/anujyad31/agent-wizard/internal/catalog"
+	check "github.com/anujyad31/agent-wizard/internal/ci"
+	"github.com/anujyad31/agent-wizard/internal/community"
+	"github.com/anujyad31/agent-wizard/internal/config"
+	"github.com/anujyad31/agent-wizard/internal/drift"
+	"github.com/anujyad31/agent-wizard/internal/engine"
+	"github.com/anujyad31/agent-wizard/internal/manifest"
+	"github.com/anujyad31/agent-wizard/internal/migrate"
+	"github.com/anujyad31/agent-wizard/internal/skills"
 )
 
 func runListExpanded(args []string, stdout io.Writer) error {

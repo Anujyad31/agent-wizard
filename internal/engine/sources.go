@@ -5,12 +5,12 @@ import (
 	"os"
 	"path/filepath"
 
-	"github.com/aryaashish/agent-wizard/internal/archive"
-	"github.com/aryaashish/agent-wizard/internal/cache"
-	"github.com/aryaashish/agent-wizard/internal/community"
-	"github.com/aryaashish/agent-wizard/internal/config"
-	"github.com/aryaashish/agent-wizard/internal/skills"
-	"github.com/aryaashish/agent-wizard/internal/vcs"
+	"github.com/anujyad31/agent-wizard/internal/archive"
+	"github.com/anujyad31/agent-wizard/internal/cache"
+	"github.com/anujyad31/agent-wizard/internal/community"
+	"github.com/anujyad31/agent-wizard/internal/config"
+	"github.com/anujyad31/agent-wizard/internal/skills"
+	"github.com/anujyad31/agent-wizard/internal/vcs"
 )
 
 type materializedSource struct {

@@ -35,7 +35,7 @@ build_target() {
   out_dir="$(mktemp -d)"
   GOOS="$goos" GOARCH="$goarch" CGO_ENABLED=0 \
     go build \
-      -ldflags="-s -w -X github.com/aryaashish/agent-wizard/internal/buildinfo.Version=v${VERSION} -X github.com/aryaashish/agent-wizard/internal/buildinfo.Commit=${COMMIT} -X github.com/aryaashish/agent-wizard/internal/buildinfo.Date=${DATE}" \
+      -ldflags="-s -w -X github.com/anujyad31/agent-wizard/internal/buildinfo.Version=v${VERSION} -X github.com/anujyad31/agent-wizard/internal/buildinfo.Commit=${COMMIT} -X github.com/anujyad31/agent-wizard/internal/buildinfo.Date=${DATE}" \
       -o "${out_dir}/${bin_name}" \
       "$ROOT_DIR"
   if [[ "$archive_ext" == "zip" ]]; then

@@ -3,10 +3,10 @@ package engine
 import (
 	"strings"
 
-	"github.com/aryaashish/agent-wizard/internal/config"
-	"github.com/aryaashish/agent-wizard/internal/hashutil"
-	"github.com/aryaashish/agent-wizard/internal/lockfile"
-	"github.com/aryaashish/agent-wizard/internal/manifest"
+	"github.com/anujyad31/agent-wizard/internal/config"
+	"github.com/anujyad31/agent-wizard/internal/hashutil"
+	"github.com/anujyad31/agent-wizard/internal/lockfile"
+	"github.com/anujyad31/agent-wizard/internal/manifest"
 )
 
 // GenerateLockfile writes agentskills.lock from the current resolved skill graph.

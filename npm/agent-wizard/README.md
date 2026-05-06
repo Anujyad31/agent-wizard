@@ -18,5 +18,5 @@ agent-wizard --version
 ## Environment overrides
 
 - `AGENT_WIZARD_VERSION`: pin release version (default: `latest`)
-- `AGENT_WIZARD_REPO`: override GitHub repo (default: `AryaAshish/agent-wizard`)
+- `AGENT_WIZARD_REPO`: override GitHub repo (default: `AnujYad31/agent-wizard`)
 - `AGENT_WIZARD_CACHE_DIR`: override local binary cache location
